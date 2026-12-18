@@ -4,7 +4,7 @@
         "command": "astyleformat"
     },
     {
-        "caption": "SublimeAStyleFormmatter: Format Current Selection",
+        "caption": "SublimeAStyleFormatter: Format Current Selection",
         "command": "astyleformat",
         "args": {"selection_only": true}
     }

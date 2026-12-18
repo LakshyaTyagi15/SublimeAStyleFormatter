@@ -1,6 +1,6 @@
 [
     {
-        "keys": ["ctrl+alt+f"], "command": "astyleformat",
+        "keys": ["ctrl+i"], "command": "astyleformat",
         "context": [{"key": "astyleformat_is_enabled", "operator": "equal", "operand": ""}]
     },
     {

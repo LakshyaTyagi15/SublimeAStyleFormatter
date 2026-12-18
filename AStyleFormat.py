@@ -27,14 +27,9 @@ import re
 import os
 import sys
 
-if sys.version_info < (3, 0):
-    import pyastyle
-    from AStyleFormatterLib import get_syntax_mode_mapping, Options
-    from AStyleFormatterLib.MergeUtils import merge_code
-else:
-    from . import pyastyle
-    from .AStyleFormatterLib import get_syntax_mode_mapping, Options
-    from .AStyleFormatterLib.MergeUtils import merge_code
+from . import pyastyle
+from .AStyleFormatterLib import get_syntax_mode_mapping, Options
+from .AStyleFormatterLib.MergeUtils import merge_code
 
 
 __file__ = os.path.normpath(os.path.abspath(__file__))
